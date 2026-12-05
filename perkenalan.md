@@ -36,10 +36,10 @@ Dari Samarinda ke D.I Yogyakara touring pakai motor coy.
 
 Centang saat sudah berhasil mencobanya.
 
-- [✅] `git config` — nama dan email sudah diatur
-- [✅ ] `git init` — folder jadi repository
-- [✅ ] `git status` — bisa membaca statusnya
-- [ ] `git add` + `git commit` — commit pertamaku (file ini!)
+- [x] `git config` — nama dan email sudah diatur
+- [x] `git init` — folder jadi repository
+- [x] `git status` — bisa membaca statusnya
+- [x] `git add` + `git commit` — commit pertamaku (file ini!)
 - [ ] `git revert` — berhasil membatalkan satu commit
 - [ ] `git branch` / `git checkout -b` — punya cabang sendiri
 - [ ] `git merge` — berhasil menggabungkan cabang
