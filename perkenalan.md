@@ -28,7 +28,7 @@
 
 ## 3. Fun Fact Tentang Aku
 
-Dari Samarinda ke D.I Yogyakara touring pakai motor coy.
+Dari Samarinda ke D.I. Yogyakara touring pakai motor coy.
 
 ---
 
@@ -43,8 +43,8 @@ Centang saat sudah berhasil mencobanya.
 - [ ] `git revert` — berhasil membatalkan satu commit
 - [ ] `git branch` / `git checkout -b` — punya cabang sendiri
 - [ ] `git merge` — berhasil menggabungkan cabang
-- [ ] `git remote add origin` — repo lokal tersambung ke GitHub
-- [ ] `git push` — kodeku sudah ada di GitHub
+- [x] `git remote add origin` — repo lokal tersambung ke GitHub
+- [x] `git push` — kodeku sudah ada di GitHub
 - [ ] `git clone` — berhasil mengunduh repository
 
 *Terima kasih sudah mengisi! Sampai jumpa di commit berikutnya. 🚀*
