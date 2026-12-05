@@ -14,21 +14,21 @@
 
 ## 1. Tentang Aku
 
-- **Nama lengkap:** rizal
-- **Nama panggilan:** rejul
-- **Kampus / Jurusan:** ...
-- **Angkatan:** ...
-- **Asal / domisili:** ...
+- **Nama lengkap:** Muhammad Navies Ramadhan
+- **Nama panggilan:** Navies
+- **Kampus / Jurusan:** UPNVYK INFORMATIKA
+- **Angkatan:** 2626
+- **Asal / domisili:** Samarinda, Kalimantan Timur
 
 ## 2. Akun
 
-- **Username GitHub:** ...
-- **Email yang dipakai di GitHub:** ...
-- **LinkedIn / Instagram (opsional):** ...
+- **Username GitHub:** NaviesNox
+- **Email yang dipakai di GitHub:** muhammadnaviesr@gmail.com
+- **LinkedIn / Instagram (opsional):** https://www.linkedin.com/in/naviesnox/ / @navies_nox
 
 ## 3. Fun Fact Tentang Aku
 
-...
+Dari Samarinda ke D.I Yogyakara touring pakai motor coy.
 
 ---
 
@@ -36,9 +36,9 @@
 
 Centang saat sudah berhasil mencobanya.
 
-- [ ] `git config` — nama dan email sudah diatur
-- [ ] `git init` — folder jadi repository
-- [ ] `git status` — bisa membaca statusnya
+- [✅] `git config` — nama dan email sudah diatur
+- [✅ ] `git init` — folder jadi repository
+- [✅ ] `git status` — bisa membaca statusnya
 - [ ] `git add` + `git commit` — commit pertamaku (file ini!)
 - [ ] `git revert` — berhasil membatalkan satu commit
 - [ ] `git branch` / `git checkout -b` — punya cabang sendiri
